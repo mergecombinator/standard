@@ -12,6 +12,9 @@ Every URL below returns plain markdown as `text/plain` with open CORS. No file d
 - [Pursue Agreement](https://mergecombinator.com/standard/pursue.md): Stage 02. Version 1.1. 6 months, no equity. Names roles from the Role Taxonomy, states the conditions for forming a company, and restricts each party only from pursuing the same opportunity with a third party without notice.
 - [Form Agreement](https://mergecombinator.com/standard/form.md): Stage 03. Version 0.9, pre-release draft, not yet reviewed by counsel. Grants equity to a contributing partner (an individual or an organization) in a new or existing company, vesting on named milestones with a time-based portion. Schedule 1 holds the deal terms, Schedule 2 the default positions by role, and Schedule 3 the terms for forming a new company. Does not cover an investment of money.
 
+- [Team Agreement](https://mergecombinator.com/standard/team.md): Teaming. Version 1.0-draft, not sent to any party, pending counsel review. A master agreement, signed once per partner, for teaming with an established company on government contract opportunities. No equity and no fees in either direction. Each party prices its own scope with no markup. The prime contractor is chosen by rule: the party with the shortest existing contract path to the buyer. Notice-based exclusivity on each named opportunity only, protection of data rights and SBIR Phase III eligibility, one-year confidentiality, export-controlled information handling, and termination on 14 days' notice. Blanks are named tokens, listed in the field table at the end.
+- [Pursuit Addendum](https://mergecombinator.com/standard/team-addendum.md): Teaming. Version 1.0-draft, not sent to any party, pending counsel review. One page per opportunity under a Team Agreement: opportunity, buyer, problem owner, contract path and prime with the reason, each party's scope in plain words with no price, customer contact owner, notice period, and end date. Blanks are named tokens, listed in the field table at the end.
+
 ## Reference
 
 - [Role Taxonomy](https://mergecombinator.com/standard/roles.md): Version 1.1. The six roles a participant holds under Pursue and Form, and the conditions for holding a seat on a part-time basis.
@@ -22,6 +25,7 @@ Every URL below returns plain markdown as `text/plain` with open CORS. No file d
 - Read the field table at the end of the Explore Agreement. Replace each `{{token}}` with a value. Leave the eight signature tokens alone, since the parties fill those when they sign.
 - The deliverables table in section 1 is fixed at three rows. The first two rows name the signing parties. Leave the third row blank if no additional responsible party has a deliverable.
 - `review_date` is the effective date plus 30 days.
+- For a Pursuit Addendum, read its field table. `prime_party` follows Section 4 of the Team Agreement and is not a choice: record the contract path and its rank in `prime_reason`. Leave a token in place when the fact is not known. Never enter a price.
 - Do not change any other text. A proposed change to the text belongs in an issue.
 
 ## Source
