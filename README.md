@@ -15,6 +15,8 @@ Published by [Merge Combinator](https://mergecombinator.com).
 | [`form-agreement.md`](form-agreement.md) | 03 Form | Ongoing | Yes, with vesting | v0.9, pre-release draft |
 | [`role-taxonomy.md`](role-taxonomy.md) | Reference | | | v1.1 |
 | [`pipeline-and-gates.md`](pipeline-and-gates.md) | Reference | | | v1.1 |
+| [`team-agreement.md`](team-agreement.md) | Teaming | Until terminated | None | v1.0-draft, not sent to any party, pending counsel review |
+| [`team-addendum.md`](team-addendum.md) | Teaming | One opportunity | None | v1.0-draft, not sent to any party, pending counsel review |
 
 - **Explore** is a 30-day mutual evaluation: confidentiality, one named
   deliverable per party, no exclusivity, no fees, and a review date.
@@ -25,6 +27,12 @@ Published by [Merge Combinator](https://mergecombinator.com).
   an organization, in exchange for defined contributions, vesting on named
   milestones. It works for a new company or an existing one. It does not cover
   an investment of money.
+- **Team** is a master agreement, signed once, for teaming with an
+  established company on government contract opportunities. Each opportunity
+  is recorded in a one-page Pursuit Addendum. No equity, no fees, and the
+  prime contractor is chosen by rule from the contract paths the parties
+  already hold. A new venture found during a pursuit moves to Explore or
+  Pursue.
 
 `spec/page-reference.html` is the reference markup for the public page at
 mergecombinator.com/standard. It is a page specification, not a document of the
@@ -41,6 +49,8 @@ https://mergecombinator.com/standard/pursue.md     Pursue Agreement
 https://mergecombinator.com/standard/form.md       Form Agreement
 https://mergecombinator.com/standard/roles.md      Role Taxonomy
 https://mergecombinator.com/standard/pipeline.md   Venture Pipeline and Gates
+https://mergecombinator.com/standard/team.md       Team Agreement
+https://mergecombinator.com/standard/team-addendum.md  Pursuit Addendum
 ```
 
 This repository is the source. The site serves a pinned release of it.
